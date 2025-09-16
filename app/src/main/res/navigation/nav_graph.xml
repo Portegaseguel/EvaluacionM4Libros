@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="cl.unab.evaluacionm4_libros.HomeFragment"
+        android:label="@string/tab_home" />
+
+    <fragment
+        android:id="@+id/booksFragment"
+        android:name="cl.unab.evaluacionm4_libros.BooksFragment"
+        android:label="@string/tab_books">
+        <action
+            android:id="@+id/action_books_to_detail"
+            app:destination="@id/detailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="cl.unab.evaluacionm4_libros.DetailFragment"
+        android:label="@string/title_detail">
+        <argument android:name="title"    app:argType="string" />
+        <argument android:name="author"   app:argType="string" />
+        <argument android:name="year"     app:argType="string" />
+        <argument android:name="type"     app:argType="string" />
+        <argument android:name="desc"     app:argType="string" />
+        <argument android:name="imageRes" app:argType="reference" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/creditsFragment"
+        android:name="cl.unab.evaluacionm4_libros.CreditsFragment"
+        android:label="@string/tab_credits" />
+</navigation>
+
+

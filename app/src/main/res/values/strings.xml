@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">EvaluacionM4-Libros</string>
+
+    <!-- Tabs y botones -->
+    <string name="tab_home">Inicio</string>
+    <string name="tab_books">Libros</string>
+    <string name="tab_credits">Créditos</string>
+    <string name="credits_title">Créditos</string>
+    <string name="btn_more_details">Más detalles</string>
+    <string name="title_detail">Detalle</string>
+
+    <!-- Accesibilidad -->
+    <string name="book_cover">Portada del libro</string>
+
+    <!-- Ficha basica -->
+    <string name="label_author">Autor</string>
+    <string name="label_year">Año</string>
+    <string name="label_type">Tipo</string>
+
+    <!-- Descripcion -->
+    <string name="section_description">Descripción</string>
+    <string name="label_desc">Descripción</string>
+</resources>
+
